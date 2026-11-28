@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/assets/threadmark-logo.png" alt="Threadmark logo: a teal thread folded into a bookmark" width="144" height="144">
+</p>
+
 # Threadmark
 
 **Experimental working memory for evolving workflows, by [SaoLabs AI](https://github.com/saolabsai).**
